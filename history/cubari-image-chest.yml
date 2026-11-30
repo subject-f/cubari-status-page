@@ -1,7 +1,7 @@
 url: https://cubari.moe/read/imgchest/o24aepq27lj/?cache_buster=$GITHUB_RUN_NUMBER
-status: up
-code: 200
-responseTime: 6810
-lastUpdated: 2026-11-30T02:50:21.370Z
+status: down
+code: 500
+responseTime: 122
+lastUpdated: 2026-11-30T09:03:14.200Z
 startTime: 2023-09-08T03:38:43.216Z
 generator: Upptime <https://github.com/upptime/upptime>
