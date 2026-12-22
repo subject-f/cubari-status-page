@@ -203,7 +203,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/cubari.moe.ico",
     "slug": "cubari-mang-adventure",
     "status": "down",
-    "uptime": "48.44%",
+    "uptime": "48.43%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -325,7 +325,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2026-12-22": 1320,
+      "2026-12-22": 1350,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -896,7 +896,7 @@
     "timeDay": 292,
     "timeWeek": 365,
     "timeMonth": 447,
-    "timeYear": 463,
+    "timeYear": 462,
     "dailyMinutesDown": {
       "2025-12-28": 21,
       "2026-01-14": 25,
@@ -921,10 +921,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/cubari.moe.ico",
     "slug": "cubari-imgbox",
     "status": "down",
-    "uptime": "94.44%",
-    "uptimeDay": "94.37%",
-    "uptimeWeek": "50.13%",
-    "uptimeMonth": "87.22%",
+    "uptime": "94.43%",
+    "uptimeDay": "92.29%",
+    "uptimeWeek": "49.83%",
+    "uptimeMonth": "87.15%",
     "uptimeYear": "89.93%",
     "time": 932,
     "timeDay": 5064,
@@ -1006,7 +1006,7 @@
       "2026-12-19": 663,
       "2026-12-20": 705,
       "2026-12-21": 666,
-      "2026-12-22": 81
+      "2026-12-22": 112
     }
   },
   {
@@ -1101,7 +1101,7 @@
       "2026-10-04": 106,
       "2026-10-13": 73,
       "2026-10-12": 16,
-      "2026-12-22": 1330,
+      "2026-12-22": 1360,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -1258,7 +1258,7 @@
     "timeDay": 544,
     "timeWeek": 694,
     "timeMonth": 1044,
-    "timeYear": 893,
+    "timeYear": 894,
     "dailyMinutesDown": {
       "2025-12-23": 152,
       "2025-12-27": 16,
