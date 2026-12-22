@@ -1,7 +1,7 @@
 url: https://cubari.moe/?cache_buster=$GITHUB_RUN_NUMBER
 status: up
 code: 200
-responseTime: 187
-lastUpdated: 2026-12-22T16:00:32.713Z
+responseTime: 339
+lastUpdated: 2026-12-22T21:36:59.434Z
 startTime: 2023-09-08T03:38:24.856Z
 generator: Upptime <https://github.com/upptime/upptime>
