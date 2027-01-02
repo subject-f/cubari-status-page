@@ -1,7 +1,7 @@
 url: https://cubari.moe/read/catbox/r47o8s/?cache_buster=$GITHUB_RUN_NUMBER
-status: up
-code: 200
-responseTime: 420
-lastUpdated: 2027-01-02T03:35:29.528Z
+status: down
+code: 500
+responseTime: 8960
+lastUpdated: 2027-01-02T10:47:03.798Z
 startTime: 2023-12-05T03:28:05.832Z
 generator: Upptime <https://github.com/upptime/upptime>
